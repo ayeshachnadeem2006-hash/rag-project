@@ -1,0 +1,8 @@
+streamlit
+pandas
+langchain
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+transformers
+huggingface-hub
